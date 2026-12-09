@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML & CSS Guide</title>
+
+    <style>
+        body {
+            background-color: lightgrey;
+            font-family: Arial;
+            margin: 0;
+            color: #06385f;
+        }
+
+        header {
+            background-color: #06385f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .box {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            height: 120px;
+        }
+
+        nav {
+            text-align: right;
+        }
+
+        nav a {
+            color: white;
+            margin: 20px;
+        }
+
+        footer {
+            background-color: #06385f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .box1, .box2{
+        	text-align: left;
+        	width: 65%;
+        	background-color: white;
+        	padding: 20px;
+        	margin: 20px;
+        	box-sizing: border-box;
+        	margin-bottom: 20px;
+        	display: flow-root;
+        	min-height: 180px;
+        }
+        .box1 img, .box2 img {
+        	float: right;
+        	width: 120px;
+        	height: auto;
+        	margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>HTML & CSS GUIDE</h1>
+        <p>A beginners guide to getting started</p>
+
+        <nav>
+            <a href="https://www.w3schools.com/html/html_basic.asp">W3Schools</a>
+            <a href="https://developer.mozilla.org/en-US/">MDN Webdocs</a>
+            <a href="https://www.bing.com/videos/riverview/relatedvideo?q=tutorials+to+CSS&mid=E4A8BDF8C2375C1AE481E4A8BDF8C2375C1AE481&churl=https%3a%2f%2fwww.youtube.com%2fchannel%2fUCV7cZwHMX_0vk8DSYrS7GCg&FORM=VIRE">Tutorials</a>
+            <a href="https://www.sublimetext.com/">Sublime Text</a>
+            <a href="https://www.nchsoftware.com/ftp/index.html?kw=ftp%20upload&m=e&d=c&c=77309633381612&ag=1668175099&msclkid=40ad9157b6ac1f9efb5cfa4117153d03&utm_source=bing&utm_medium=cpc&utm_campaign=EN-C1%20Search&utm_term=ftp%20upload&utm_content=FTP%20Software">Link to FPT Upload</a>
+        </nav>
+    </header>
+
+    <div class="box1">
+        <img src="HTMLLogo.jpg">
+        <h1>What is HTML?</h1>
+        <p>HTML (HyperText Markup Language) is the standard markup language used to create and structure web pages, defining the content and layout for browsers.</p>
+    </div>
+
+    <div class="box2">
+    	<img src="CSSLogo.jpg">
+        <h1>What is CSS?</h1>
+        <p>CSS stands for Cascading Style Sheets, a stylesheet language used to control the presentation and visual design of web pages.</p>
+    </div>
+
+    <div class="box" id="html">
+        <h1>HTML</h1>
+        <p>HTML has many different features like Div tags, Section tags, headings and lists. HTML has a DOCTYPE which is an instruction to the browser to render the page in standards mode. </p>
+        <p> < h1 > This is a Heading < /h1 > < p > This is a Paragraph < /p > </p>
+    <div class="box" id="css">
+        <h1>CSS</h1>
+        <p>CSS has a wide range of different code you can play around with like styling your webpage. Inline CSS is written directly inside an HTML element using the style attribute. Internal CSS is placed inside a < style > tag in the < head > section of the HTML document. External CSS is stored in a separate .css file and linked to the HTML via the < link > tag in < head ></p>
+    </div>
+
+</body>
+</html>
